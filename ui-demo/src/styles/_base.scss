@@ -1,0 +1,15 @@
+@use "tokens" as t;
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: t.$paper;
+  color: t.$ink;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible { outline: 3px solid t.$blue; outline-offset: 2px; }
+button:disabled { cursor: default; }

@@ -6,3 +6,6 @@ bin/
 obj/
 config.local.json
 *.secrets.json
+
+node_modules/
+dist/

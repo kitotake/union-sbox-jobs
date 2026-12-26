@@ -1,0 +1,38 @@
+@use "tokens" as t;
+
+.job-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  &__item {
+    display: grid;
+    gap: 0.25rem;
+    width: 100%;
+    padding: t.$space;
+    border: 0;
+    border-bottom: 1px solid t.$line;
+    border-left: 6px solid transparent;
+    background: transparent;
+    text-align: left;
+
+    &[aria-pressed="true"] {
+      border-left-color: t.$blue;
+      background: t.$surface;
+    }
+  }
+
+  &__name { font-size: 1.2rem; font-weight: 700; }
+  &__current { margin-left: 0.75rem; color: t.$blue; font-size: 0.875rem; }
+  &__description { color: t.$muted; }
+}
+
+.slots {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  &__pips { display: flex; gap: 3px; }
+  &__pip { width: 0.7rem; height: 0.9rem; border: 2px solid t.$ink; }
+  &__pip--taken { background: t.$ink; }
+}
